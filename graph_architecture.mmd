@@ -1,0 +1,25 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	call_model(call_model)
+	execute_tools(execute_tools)
+	finalize(finalize)
+	handle_limit(handle_limit)
+	handle_error(handle_error)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> call_model;
+	call_model -.-> execute_tools;
+	call_model -.-> finalize;
+	call_model -.-> handle_error;
+	call_model -.-> handle_limit;
+	execute_tools --> call_model;
+	finalize --> __end__;
+	handle_error --> __end__;
+	handle_limit --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

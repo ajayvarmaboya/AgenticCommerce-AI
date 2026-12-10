@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ES2022","DOM"],"module":"NodeNext","moduleResolution":"NodeNext","strict":true,"outDir":".test-build","rootDir":"src","skipLibCheck":true},"include":["src/domain.ts","src/api.ts","src/recovery.ts"]}

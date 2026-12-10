@@ -1,0 +1,116 @@
+
+# =========================================
+# Python virtual environments
+# =========================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# Python generated files
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================================
+# Environment variables and credentials
+# =========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# =========================================
+# SQLite databases
+# =========================================
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# =========================================
+# Frontend dependencies and generated files
+# =========================================
+
+node_modules/
+dist/
+.test-build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# =========================================
+# Test reports and runtime logs
+# =========================================
+
+reports/
+*.log
+*-test-output.txt
+*-smoke-output.txt
+
+.coverage
+.coverage.*
+htmlcov/
+
+# =========================================
+# Backups and temporary files
+# =========================================
+
+backup/
+backups/
+backup_*
+*.bak
+*.tmp
+*.zip
+
+# Unidentified local file pending inspection
+
+/quantity
+
+# =========================================
+# IDE and operating system files
+# =========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================================
+# Windows generated metadata
+# =========================================
+desktop.ini
+Desktop.ini
+
+# =========================================
+# Previous documentation draft
+# =========================================
+/README_PHASE6_DRAFT.md
+
+# =========================================
+# Generated packaging output
+# =========================================
+
+build/
